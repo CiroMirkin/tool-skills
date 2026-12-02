@@ -11,4 +11,4 @@ Todo lo que dice el README sale del repo: un comando, flag, variable, versión o
 
 1. **Elegir el modo.** Lo dice el argumento (`/tools:readme simple`, `/tools:readme completo`) o el pedido: *simple* cuando pide lo justo para operar el sistema (levantarlo, probarlo, desplegarlo); *completo* cuando pide la presentación del proyecto. Si el pedido no lo define, preguntar. Hecho cuando el modo está decidido.
 2. **Seguir los pasos del modo**: [`completo.md`](completo.md) o [`simple.md`](simple.md). Hecho cuando se cumple el criterio de terminado del último paso de ese archivo.
-3. **Reportar** el archivo escrito y, como preguntas, lo que no se pudo confirmar desde el repo (un requisito, una versión, un paso de instalación o de deploy dudoso).
+3. **Reportar** los archivos escritos (`README.md` y, si se creó, `docs.md`) y, como preguntas, lo que no se pudo confirmar desde el repo (un requisito, una versión, un paso de instalación o de deploy dudoso).

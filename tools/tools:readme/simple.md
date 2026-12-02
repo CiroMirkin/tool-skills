@@ -16,8 +16,9 @@ El README es un **manual de operación**: quien llega al proyecto copia y pega c
    | **Versionado**: cómo se numera y se publica una versión (semver, tags, changesets, release-please) y qué dispara un release | workflows de release, `CHANGELOG.md`, config de changesets o semantic-release, `git tag` |
 
    Si dos fuentes se contradicen (`.nvmrc` dice 20 y CI usa 18), el README toma la que usa producción y el reporte lo señala.
-2. **Escribir** `README.md` en la raíz con la estructura de abajo, en el idioma de los docs del proyecto. Si ya había README, conservar lo que siga siendo cierto y sirva para operar. Hecho cuando cada comando, versión y variable del README es uno que el paso 1 encontró en el repo.
-3. **Verificar**: cada ruta relativa y cada link existe, cada script nombrado está en su manifiesto, cada variable de la tabla la lee el código o un workflow, y cada valor de ejemplo de un secreto es un placeholder. Hecho cuando no queda ningún link roto ni secreto real.
+2. **Mover a `docs.md` lo que no es operación.** Solo si ya había un README con contenido que no entra en la estructura de abajo (presentación, features, arquitectura, diagramas, historia, FAQ, guías de uso). Ese contenido pasa a `docs.md` en la raíz, tal cual estaba y con sus encabezados, imágenes y links ajustados a la nueva ruta; si `docs.md` ya existe, se agrega al final sin pisar lo que tenía. Nada del README viejo se descarta: lo que sigue siendo cierto y sirve para operar queda en el README, todo lo demás va a `docs.md`. Hecho cuando cada sección del README viejo está en el README nuevo o en `docs.md`.
+3. **Escribir** `README.md` en la raíz con la estructura de abajo, en el idioma de los docs del proyecto. Si el paso 2 creó o usó `docs.md`, el README lo enlaza justo debajo de la línea que dice qué es el proyecto. Hecho cuando cada comando, versión y variable del README es uno que el paso 1 encontró en el repo.
+4. **Verificar**: cada ruta relativa y cada link existe (en el README y en `docs.md`), cada script nombrado está en su manifiesto, cada variable de la tabla la lee el código o un workflow, y cada valor de ejemplo de un secreto es un placeholder. Hecho cuando no queda ningún link roto ni secreto real.
 
 ## Estructura
 
@@ -27,6 +28,8 @@ Una sección por entorno; dentro de cada una, los pasos en el orden en que se ej
 # <nombre>
 
 <Qué es, en una línea.>
+
+<Solo si existe docs.md: Documentación del proyecto (presentación, arquitectura, guías) en [docs.md](docs.md).>
 
 ## Requisitos
 
