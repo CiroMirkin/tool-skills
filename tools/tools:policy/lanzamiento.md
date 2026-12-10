@@ -8,13 +8,36 @@ Preguntar solo lo que el código no responde. Un bloque por vez, cada pregunta c
 
 | Bloque | Preguntas | Alimenta |
 | --- | --- | --- |
-| Quién | Persona o sociedad responsable, país, domicilio legal, email de contacto y de derechos, ley y tribunal aplicables | Todos |
+| Quién | Perfil (particular u organización, ver abajo), país, domicilio legal, email de contacto y de derechos, ley y tribunal aplicables | Todos |
 | A quién | Países de los usuarios, edad mínima, si se cobra, si hay móvil nativo | Privacidad, términos, tiendas |
 | Datos | Retención real (incluidos backups), dónde corre cada proveedor, si se puede exportar y borrar la cuenta hoy | Privacidad, procedimientos |
 | Terceros | Plan y contrato de cada proveedor, DPA aceptado o no, región de datos | Proveedores |
 | Operación | Quién responde un incidente, canal de reportes, plazos que el dueño puede cumplir | Seguridad, procedimientos |
 
 Cortar el interrogatorio cuando cada documento aplicable tiene todos sus datos; las preguntas de una rama que no aplica no se hacen.
+
+## Perfil del responsable
+
+La primera pregunta del bloque Quién decide el **perfil**, y el perfil cambia lo que se pregunta y cómo se escribe cada documento. Se anota en `respuestas.md` y se repite en la primera fila del checklist.
+
+- **Particular**: una persona humana sin sociedad, con o sin CUIT (monotributo). Cuando factura o cobra en la app, sigue siendo particular para el resto y además es proveedor ante la ley de consumo.
+- **Organización**: sociedad (SAS, SRL, SA), asociación civil, fundación o cooperativa, con razón social y CUIT propios.
+- Un organismo público queda fuera de la skill: se escriben solo la tabla de evidencia y el checklist, y el resto se deriva al abogado (sus bases siguen reglas propias de la ley y en la UE el DPO es obligatorio [`investigacion-lanzamiento.md`, sección 5]).
+
+| Tema | Particular | Organización |
+| --- | --- | --- |
+| Responsable en la política | Nombre y apellido, CUIL o CUIT si lo tiene, domicilio y email. El domicilio se publica porque la ley lo pide; recomendar un domicilio constituido o profesional en vez del particular, y dejarlo como decisión del dueño | Razón social, CUIT, domicilio legal y, si existe, el área que atiende consultas y reclamos (como Mercado Libre y PedidosYa en `ejemplos.md`) |
+| Voz | Primera persona del singular ("guardo", "uso") o el nombre propio; un "nosotros" sugiere un equipo que no existe. Preguntarlo, con el singular como respuesta recomendada | "Nosotros", con la razón social definida una sola vez al comienzo |
+| Contacto | Un alias dedicado (`privacidad@dominio`) en lugar del email personal, para poder delegarlo o cerrarlo sin cambiar la política | Un buzón de un área (`privacidad@`, `security@`) y el contacto del DPO si lo hay |
+| Responsabilidad | Responde el patrimonio personal. La limitación de responsabilidad de los términos pesa más, y si cobra, el checklist suma "evaluar constituir una sociedad" como pendiente del abogado, sin recomendarlo la skill | Responde la sociedad. Preguntar si ya hay políticas corporativas o de grupo: los documentos se alinean con ellas y no las contradicen |
+| Consumo | Si es gratis y sin fines comerciales, si el dueño entra como proveedor queda como pendiente del abogado. Si cobra, rige completa | Rige completa siempre que haya usuarios finales |
+| Registro de bases (AAIP) | Lo presenta la persona con su CUIL o CUIT y clave fiscal. La excepción de uso exclusivamente personal (art. 24) no cubre una app con usuarios | Lo presenta el representante legal con el CUIT de la organización |
+| Proveedores y DPA | Los contratos y DPA quedan a nombre de la persona; revisar que la cuenta del proveedor no esté a nombre de otro | A nombre de la organización, y el DPA lo acepta quien puede obligarla |
+| Procedimientos | Una sola persona hace todo: plazos que pueda cumplir de verdad, y como limitación, qué pasa si no está disponible (sin reemplazo, tiempos de respuesta). Registro de actividades y evaluación de impacto en su versión mínima | Roles con nombre de área, escalamiento, quién aprueba notificar un incidente y qué categorías de personas acceden a los datos (el registro del art. 21 lo pide) |
+| SECURITY.md | Un canal y plazos modestos; sin recompensas ni safe harbor salvo que el dueño los pida | El equipo o buzón de seguridad, y preguntar por programa de recompensas y safe harbor |
+| Tiendas | La cuenta de desarrollador individual publica el nombre de la persona como vendedor; si monetiza o distribuye en la UE como comerciante, las tiendas pueden mostrar dirección y teléfono [secundaria, verificar en la política vigente de Apple y Google antes de afirmarlo] | Cuenta de organización, con D-U-N-S en Apple; los datos públicos son los de la sociedad |
+
+Las filas no aplicables al proyecto se saltean, igual que las ramas. Hecho cuando el perfil está en `respuestas.md` y cada documento escrito usa los datos y la voz de su columna.
 
 ## Términos y condiciones
 
