@@ -128,6 +128,6 @@ Buscar lo que se puede borrar, confirmar que nada en uso lo necesita y recién e
 
 ### Commits y push
 
-- Commits chicos, frecuentes y ordenados, con el formato de mensaje del usuario y del repo.
+- Commits chicos y ordenados, con el formato de mensaje del usuario y del repo.
 - El commit o el pull request explica por qué cambió el comportamiento, qué cambió y cómo se probó, para que la historia sirva al investigar o revertir. Si el formato del mensaje no deja lugar, va en el pull request.
-- Al terminar, push de la rama de trabajo (ver **Rama propia**).
+- Al terminar, pedir permiso explícito para el push de la rama de trabajo (ver **Rama propia**) y esperar la respuesta antes de hacerlo.
