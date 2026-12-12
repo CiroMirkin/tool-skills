@@ -16,6 +16,24 @@ Preguntar solo lo que el código no responde. Un bloque por vez, cada pregunta c
 
 Cortar el interrogatorio cuando cada documento aplicable tiene todos sus datos; las preguntas de una rama que no aplica no se hacen.
 
+### Preguntas sin respuesta
+
+Si el dueño no responde una pregunta, no se insiste ni se frena el resto: se anota en `docs/legal/pendientes.md`, se marca `[pendiente: ...]` donde va el dato y se pasa a la siguiente. Si sin esa respuesta no se puede escribir (el perfil o la voz), se usa la respuesta recomendada y la entrada lo dice como supuesto. Cuando el dueño la conteste más tarde, pasa a `respuestas.md`, se reemplaza el `[pendiente]` y se borra la entrada.
+
+`pendientes.md` agrupa las entradas en este orden: supuestos (preguntas sin respuesta donde se usó la recomendada), datos y decisiones del dueño, y trámites y revisión del abogado. Dentro de cada grupo, primero lo que impide publicar. Cada entrada:
+
+```markdown
+### Domicilio legal del responsable
+
+- Pregunta: ¿qué domicilio legal figura como responsable?
+- Dónde: `privacidad.md` (Responsable), `terminos.md` (Ley y jurisdicción)
+- Quién lo resuelve: dueño
+- Respuesta recomendada: un domicilio constituido o profesional, no el particular
+- Es importante porque la Ley 25.326 pide identificar al responsable de la base, y sin domicilio la política no dice ante quién se ejercen los derechos ni dónde se notifica un reclamo.
+```
+
+"Es importante porque" nombra la consecuencia concreta de dejarlo sin resolver (qué ley se incumple, qué promesa queda falsa, qué trámite no se puede presentar, qué rechaza la tienda), con la fuente de `investigacion.md` o `investigacion-lanzamiento.md` cuando la hay. Nunca un genérico como "para cumplir la ley". Los trámites del checklist y los huecos de desarrollo (exportar o borrar cuenta, banner) también van, con su tarea.
+
 ## Perfil del responsable
 
 La primera pregunta del bloque Quién decide el **perfil**, y el perfil cambia lo que se pregunta y cómo se escribe cada documento. Se anota en `respuestas.md` y se repite en la primera fila del checklist.
@@ -69,4 +87,4 @@ Menores, pagos y correo transaccional se agregan como secciones de las ramas ant
 
 ## Checklist de lanzamiento
 
-Siempre se produce. `checklist-lanzamiento.md` tiene una fila por documento o trámite con quién lo hace (skill, dueño o abogado), estado, y dónde se publica o presenta. Lo que la skill dejó escrito va como hecho; lo que depende de una firma, un registro o una decisión legal va como pendiente del dueño o del abogado, con el dato que falta. Es el cierre honesto de la skill: lo que ahí figura como pendiente no está resuelto por haber leído el código.
+Siempre se produce. `checklist-lanzamiento.md` tiene una fila por documento o trámite con quién lo hace (skill, dueño o abogado), estado, y dónde se publica o presenta. Lo que la skill dejó escrito va como hecho; lo que depende de una firma, un registro o una decisión legal va como pendiente del dueño o del abogado y enlaza su entrada en `pendientes.md`, donde está el dato que falta y por qué importa. Es el cierre honesto de la skill: lo que ahí figura como pendiente no está resuelto por haber leído el código.
